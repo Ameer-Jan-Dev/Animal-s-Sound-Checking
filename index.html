@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animals' Sound Predictor</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-light">
+    <h1 class="my-3 text-center text-primary">Know Your Animal's Sound</h1>
+    <div class="container">
+      <label class="form-label fs-4 fw-normal" for="name"
+        >Your Animal's Name?</label
+      >
+      <input
+        class="form-control animalName"
+        type="text"
+        id="name"
+        name="name"
+        placeholder="e.g cat, dog"
+      />
+      <button class="btn btn-primary my-2" id="clickBTN">Check</button>
+      <p class="mt-4 fs-3" id="result"></p>
+    </div>
+
+    <!-- JS linking -->
+    <script src="script.js"></script>
+  </body>
+</html>
